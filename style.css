@@ -1,0 +1,41 @@
+body{
+    background:#0f172a;
+    font-family: Consolas, monospace;
+    margin:0;
+    padding:30px;
+}
+
+.title{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:30px;
+}
+
+.box{
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:12px;
+    background:#020617;
+    color:#e5e7eb;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.box h2{
+    margin-bottom:10px;
+}
+
+pre{
+    overflow-x:auto;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* Separate styles */
+.q1{ border-left:6px solid #22c55e; }
+.q2{ border-left:6px solid #eab308; }
+.q3{ border-left:6px solid #38bdf8; }
+.q4{ border-left:6px solid #f97316; }
+.q5{ border-left:6px solid #a855f7; }
+.q6{ border-left:6px solid #ef4444; }
+.q7{ border-left:6px solid #14b8a6; }
+.q8{ border-left:6px solid #f472b6; }

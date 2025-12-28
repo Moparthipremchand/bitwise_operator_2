@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1 class="title">JavaScript Switch Case Practice</h1>
+
+<div class="box q1">
+<h2> 1️⃣ Weekday Switch</h2>
+<pre><code>
+let n1=+prompt("enter number from 1 to 7 to print week")
+switch(n1){
+    case 1: 
+        console.log("sunday")
+        break
+    case 2: 
+        console.log("monday")
+        break
+    case 3: 
+        console.log("tuesday")
+        break
+    case 4: 
+        console.log("wednesday")
+        break
+    case 5: 
+        console.log("thirsday")
+        break
+    case 6: 
+        console.log("friday")
+        break
+    case 7: 
+        console.log("saturday")
+        break
+    default: 
+        console.log("enter number")
+}
+</code></pre>
+</div>
+
+<div class="box q2">
+<h2>2️⃣ Traffic Light</h2>
+<pre><code>
+let lights=prompt("enter traffic light colors")
+switch(lights){
+    case "red": 
+        console.log("stop")
+        break
+    case "yellow": 
+        console.log("get ready to go")
+        break
+    case "green": 
+        console.log("go")
+        break
+    default: 
+        console.log("invalid color")
+}
+</code></pre>
+</div>
+
+<div class="box q3">
+<h2>3️⃣ Month Days</h2>
+<pre><code>
+let month=+prompt("enter month number")
+switch(month){
+    case 1: 
+        console.log("jan 31 days")
+        break
+    case 2: 
+        console.log("feb 28 days")
+        break
+    case 3: 
+        console.log("mar 31 days")
+        break
+    case 4: 
+        console.log("apr 30 days")
+        break
+    case 5: 
+        console.log("may 31 days")
+        break
+    case 6: 
+        console.log("jun 30 days")
+        break
+    case 7: 
+        console.log("jul 31 days")
+        break
+    case 8: 
+        console.log("aug 31 days")
+        break
+    case 9: 
+        console.log("sep 30 days")
+        break
+    case 10: 
+        console.log("oct 31 days")
+        break
+    case 11: 
+        console.log("nov 30 days")
+        break
+    case 12: 
+        console.log("dec 31 days")
+        break
+    default: 
+        console.log("invalid month")
+}
+</code></pre>
+</div>
+
+<div class="box q4">
+<h2>4️⃣ Fruit Price Category</h2>
+<pre><code>
+let fruit=prompt("enter fruit name")
+switch(fruit){
+    case "apple": 
+        console.log("High price")
+        break
+    case "banana": 
+        console.log("Low price")
+        break
+    case "mango": 
+        console.log("Medium price")
+        break
+    case "orange": 
+        console.log("Medium price")
+        break
+    default: 
+        console.log("not available")
+}
+</code></pre>
+</div>
+
+<div class="box q5">
+<h2>5️⃣ Grade System</h2>
+<pre><code>
+let marks=+prompt("enter marks")
+switch(true){
+    case marks>85: 
+        console.log("A grade")
+        break
+    case marks>60: 
+        console.log("B grade")
+        break
+    case marks>45: 
+        console.log("C grade")
+        break
+    case marks>35: 
+        console.log("D grade")
+        break
+    default: 
+        console.log("Fail")
+}
+</code></pre>
+</div>
+
+<div class="box q6">
+<h2>6️⃣ Calculator Operator</h2>
+<pre><code>
+let operator=prompt("enter operator")
+switch(operator){
+    case "+": 
+        console.log("Addition")
+        break
+    case "-": 
+        console.log("Subtraction")
+        break
+    case "*": 
+        console.log("Multiplication")
+        break
+    case "/": 
+        console.log("Division")
+        break
+    default: 
+        console.log("Invalid")
+}
+</code></pre>
+</div>
+
+<div class="box q7">
+<h2>7️⃣ Vehicle Type</h2>
+<pre><code>
+let vehicle=prompt("enter vehicle")
+switch(vehicle){
+    case "car": 
+        console.log("Private vehicle")
+        break
+    case "bus": 
+        console.log("Public transport")
+        break
+    case "bike": 
+        console.log("Two wheeler")
+        break
+    case "truck": 
+        console.log("Heavy vehicle")
+        break
+    default: 
+        console.log("Unknown")
+}
+</code></pre>
+</div>
+
+<div class="box q8">
+<h2>8️⃣ Size Selector</h2>
+<pre><code>
+let num=+prompt("enter number 1-3")
+switch(num){
+    case 1: 
+        console.log("Small")
+        break
+    case 2: 
+        console.log("Medium")
+        break
+    case 3: 
+        console.log("Large")
+        break
+    default: 
+        console.log("Invalid")
+}
+</code></pre>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
